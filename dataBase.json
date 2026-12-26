@@ -1,0 +1,18 @@
+{
+  "packages": [
+    {
+      "packageName": "ascifly",
+      "version": "1.0.0",
+      "link": "https://github.com/intriXlabs/ascifly",
+      "crossOS": true,
+      "description": "Terminal-based firefly simulation using UTF glyphs and ANSI truecolor."
+    },
+    {
+      "packageName": "xTree",
+      "version": "0.1.0",
+      "link": "https://github.com/intriXlabs/xTree",
+      "crossOS": true,
+      "description": "Transparent ASCII Christmas tree renderer for the terminal."
+    }
+  ]
+}
